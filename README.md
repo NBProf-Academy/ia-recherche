@@ -210,7 +210,7 @@ ia-recherche/
 ├── sw.js                      # Service worker / cache hors connexion
 ├── offline.html               # Page hors connexion
 ├── README_DEPLOIEMENT.md      # Notes de déploiement
-└── CHANGELOG_*.md             # Historique des versions
+└── docs/changelog/            # Historique des versions (CHANGELOG_*.md)
 ```
 
 ---
@@ -242,7 +242,7 @@ Le projet ne nécessite actuellement ni framework JavaScript, ni base de donnée
 | **v0.5.0** | Édition avancée des projets |
 | **v0.4.1** | Import des sauvegardes de projets |
 
-Les détails de chaque évolution sont disponibles dans les fichiers `CHANGELOG_*.md` et dans les Releases GitHub.
+Les détails de chaque évolution sont disponibles dans les fichiers `docs/changelog/CHANGELOG_*.md` et dans les Releases GitHub.
 
 ---
 
