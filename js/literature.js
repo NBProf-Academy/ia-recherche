@@ -1379,6 +1379,7 @@
           'Référence ajoutée avec succès.'
         )
       );
+    }
 
     currentProject.updatedAt =
       currentTime;
