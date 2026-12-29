@@ -8,7 +8,7 @@
 
 Une application web progressive (PWA) pour organiser un projet de recherche, suivre son avancement et transformer les données du chercheur en feuille de route, tableau de bord et rapport de synthèse.
 
-**Version stable : v1.0.0**
+**Version stable : v1.3.3**
 
 [🌐 Ouvrir l’application](https://nbprof-academy.github.io/ia-recherche/) · [📦 Release v1.0.0](https://github.com/NBProf-Academy/ia-recherche/releases/tag/v1.0.0)
 
