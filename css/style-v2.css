@@ -1206,3 +1206,6 @@ html[dir=rtl] .unified-result-card,html[dir=rtl] .unified-source-note{text-align
   border-color: rgba(66, 212, 255, 0.4);
   background: rgba(66, 212, 255, 0.12);
 }
+
+/* v1.3.3 — fenêtres centrées : la remise à zéro « *{margin:0} » retirait le centrage natif des <dialog> */
+dialog[open]{margin:auto;max-height:calc(100vh - 32px);max-height:calc(100dvh - 32px);overflow:auto}
