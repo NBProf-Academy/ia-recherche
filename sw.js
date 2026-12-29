@@ -1,4 +1,4 @@
-const CACHE='nbprof-research-hub-v1.3.1-dev';
+const CACHE='nbprof-research-hub-v1.3.2';
 const ASSETS=[
   './',
   './index.html',
@@ -32,10 +32,6 @@ const ASSETS=[
   './pages/literature.html',
   './pages/diagnostic-recherche.html',
   './pages/presentation.html',
-  './images/launch/home.png',
-  './images/launch/assistant.png',
-  './images/launch/dashboard.png',
-  './images/launch/report.png',
   './icon-192.png',
   './icon-512.png',
   './images/favicon-32.png',

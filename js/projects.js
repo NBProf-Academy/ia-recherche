@@ -427,12 +427,9 @@ function saveProjects() {
           )
         )
       : `${referenceCount} ${escapeHtml(
-          t(
-            'project_references',
-            referenceCount > 1
-              ? 'références'
-              : 'référence'
-          )
+          referenceCount > 1
+            ? t('project_references', 'références')
+            : t('project_reference', 'référence')
         )}`
   }
 </a>
